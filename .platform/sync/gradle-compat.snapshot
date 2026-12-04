@@ -1,0 +1,36 @@
+M	app
+D	app	bom	androidx.compose:compose-bom:2026.02.01	IMPLEMENTATION	
+D	app	bom	androidx.compose:compose-bom:2026.02.01	IMPLEMENTATION	debug
+D	app	lib	androidx.activity:activity-compose:1.13.0	IMPLEMENTATION	
+D	app	lib	androidx.compose.animation:animation	IMPLEMENTATION	
+D	app	lib	androidx.compose.foundation:foundation	IMPLEMENTATION	
+D	app	lib	androidx.compose.material3:material3	IMPLEMENTATION	
+D	app	lib	androidx.compose.material:material-icons-extended	IMPLEMENTATION	
+D	app	lib	androidx.compose.ui:ui	IMPLEMENTATION	
+D	app	lib	androidx.compose.ui:ui-tooling-preview	IMPLEMENTATION	
+D	app	lib	androidx.core:core-ktx:1.18.0	IMPLEMENTATION	
+D	app	lib	androidx.datastore:datastore-preferences:1.2.1	IMPLEMENTATION	
+D	app	lib	androidx.lifecycle:lifecycle-runtime-ktx:2.10.0	IMPLEMENTATION	
+D	app	lib	androidx.lifecycle:lifecycle-service:2.10.0	IMPLEMENTATION	
+D	app	lib	androidx.lifecycle:lifecycle-viewmodel-compose:2.10.0	IMPLEMENTATION	
+D	app	lib	androidx.profileinstaller:profileinstaller:1.4.1	IMPLEMENTATION	
+D	app	lib	com.google.dagger:hilt-android:2.60.1	IMPLEMENTATION	
+D	app	lib	com.google.dagger:hilt-compiler:2.60.1	COMPILE_ONLY	
+D	app	lib	dev.rikka.shizuku:api:13.1.5	IMPLEMENTATION	
+D	app	lib	dev.rikka.shizuku:provider:13.1.5	IMPLEMENTATION	
+D	app	lib	org.lsposed.hiddenapibypass:hiddenapibypass:6.1	IMPLEMENTATION	
+D	app	lib	androidx.compose.ui:ui-tooling	IMPLEMENTATION	debug
+D	app	lib	junit:junit:4.13.2	TEST_IMPLEMENTATION	
+D	app	lib	io.mockk:mockk:1.13.10	TEST_IMPLEMENTATION	
+D	app	lib	org.jetbrains.kotlinx:kotlinx-coroutines-test:1.8.0	TEST_IMPLEMENTATION	
+D	app	lib	app.cash.turbine:turbine:1.1.0	TEST_IMPLEMENTATION	
+D	app	lib	org.json:json:20240303	TEST_IMPLEMENTATION	
+D	app	lib	androidx.compose.ui:ui-test-junit4	TEST_IMPLEMENTATION	
+D	app	lib	androidx.compose.ui:ui-test-manifest	IMPLEMENTATION	debug
+D	app	lib	androidx.test.ext:junit:1.2.1	TEST_IMPLEMENTATION	
+D	app	lib	androidx.test.espresso:espresso-core:3.6.1	TEST_IMPLEMENTATION	
+M	baselineprofile
+D	baselineprofile	lib	androidx.test.ext:junit:1.2.1	IMPLEMENTATION	
+D	baselineprofile	lib	androidx.test.espresso:espresso-core:3.6.1	IMPLEMENTATION	
+D	baselineprofile	lib	androidx.test.uiautomator:uiautomator:2.3.0	IMPLEMENTATION	
+D	baselineprofile	lib	androidx.benchmark:benchmark-macro-junit4:1.4.1	IMPLEMENTATION	

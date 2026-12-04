@@ -1,0 +1,661 @@
+{
+  "version": 1,
+  "libraries": [
+    {
+      "name": "androidx.activity:activity-compose:1.13.0@module:app",
+      "kind": "AAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/activity/activity-compose/1.13.0/activity-compose-1.13.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/activity/activity/1.13.0/activity-1.13.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/runtime/runtime-android/1.10.4/runtime-android-1.10.4-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/runtime/runtime-saveable-android/1.10.4/runtime-saveable-android-1.10.4-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-android/1.10.4/ui-android-1.10.4-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/core/core-ktx/1.18.0/core-ktx-1.18.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-viewmodel-android/2.10.0/lifecycle-viewmodel-android-2.10.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/navigationevent/navigationevent-compose-android/1.0.0/navigationevent-compose-android-1.0.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlin/kotlin-stdlib/2.3.21/kotlin-stdlib-2.3.21.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-common-jvm/2.10.0/lifecycle-common-jvm-2.10.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-runtime-android/2.10.0/lifecycle-runtime-android-2.10.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-runtime-compose-android/2.10.0/lifecycle-runtime-compose-android-2.10.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/savedstate/savedstate-android/1.4.0/savedstate-android-1.4.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.9.0/kotlinx-coroutines-core-jvm-1.9.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/annotation/annotation-jvm/1.9.1/annotation-jvm-1.9.1.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/core/core-viewtree/1.0.0/core-viewtree-1.0.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-viewmodel-savedstate-android/2.10.0/lifecycle-viewmodel-savedstate-android-2.10.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/navigationevent/navigationevent-android/1.0.0/navigationevent-android-1.0.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/profileinstaller/profileinstaller/1.4.1/profileinstaller-1.4.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/tracing/tracing/1.2.0/tracing-1.2.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/annotation/annotation-experimental/1.4.1/annotation-experimental-1.4.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/runtime/runtime-annotation-android/1.10.4/runtime-annotation-android-1.10.4-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlinx/kotlinx-coroutines-android/1.9.0/kotlinx-coroutines-android-1.9.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/collection/collection-jvm/1.5.0/collection-jvm-1.5.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/savedstate/savedstate-compose-android/1.4.0/savedstate-compose-android-1.4.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/runtime/runtime-retain-android/1.10.4/runtime-retain-android-1.10.4-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-geometry-android/1.10.4/ui-geometry-android-1.10.4-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-graphics-android/1.10.4/ui-graphics-android-1.10.4-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-text-android/1.10.4/ui-text-android-1.10.4-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-unit-android/1.10.4/ui-unit-android-1.10.4-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-util-android/1.10.4/ui-util-android-1.10.4-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/activity/activity-ktx/1.13.0/activity-ktx-1.13.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/autofill/autofill/1.0.0/autofill-1.0.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/core/core/1.18.0/core-1.18.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/customview/customview-poolingcontainer/1.0.0/customview-poolingcontainer-1.0.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/emoji2/emoji2/1.4.0/emoji2-1.4.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-viewmodel-ktx/2.10.0/lifecycle-viewmodel-ktx-2.10.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/savedstate/savedstate-ktx/1.4.0/savedstate-ktx-1.4.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/transition/transition/1.6.0/transition-1.6.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/window/window/1.5.0/window-1.5.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/annotations/23.0.0/annotations-23.0.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/arch/core/core-common/2.2.0/core-common-2.2.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/arch/core/core-runtime/2.2.0/core-runtime-2.2.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-runtime-ktx-android/2.10.0/lifecycle-runtime-ktx-android-2.10.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.7.3/kotlinx-serialization-core-jvm-1.7.3.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-livedata-core/2.10.0/lifecycle-livedata-core-2.10.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/startup/startup-runtime/1.1.1/startup-runtime-1.1.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/concurrent/concurrent-futures/1.1.0/concurrent-futures-1.1.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/graphics/graphics-path/1.0.1/graphics-path-1.0.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/collection/collection-ktx/1.5.0/collection-ktx-1.5.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/versionedparcelable/versionedparcelable/1.1.1/versionedparcelable-1.1.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/interpolator/interpolator/1.0.0/interpolator-1.0.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-process/2.10.0/lifecycle-process-2.10.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/dynamicanimation/dynamicanimation/1.0.0/dynamicanimation-1.0.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/window/window-core-android/1.5.0/window-core-android-1.5.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/legacy/legacy-support-core-utils/1.0.0/legacy-support-core-utils-1.0.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/documentfile/documentfile/1.0.0/documentfile-1.0.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/loader/loader/1.0.0/loader-1.0.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/localbroadcastmanager/localbroadcastmanager/1.0.0/localbroadcastmanager-1.0.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/print/print/1.0.0/print-1.0.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-livedata/2.10.0/lifecycle-livedata-2.10.0-exploded/classes.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/activity/activity-compose/1.13.0/activity-compose-1.13.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/activity/activity/1.13.0/activity-1.13.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/runtime/runtime-android/1.10.4/runtime-android-1.10.4-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/runtime/runtime-saveable-android/1.10.4/runtime-saveable-android-1.10.4-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-android/1.10.4/ui-android-1.10.4-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/core/core-ktx/1.18.0/core-ktx-1.18.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-viewmodel-android/2.10.0/lifecycle-viewmodel-android-2.10.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/navigationevent/navigationevent-compose-android/1.0.0/navigationevent-compose-android-1.0.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlin/kotlin-stdlib/2.3.21/kotlin-stdlib-2.3.21-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-common-jvm/2.10.0/lifecycle-common-jvm-2.10.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-runtime-android/2.10.0/lifecycle-runtime-android-2.10.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-runtime-compose/2.10.0/lifecycle-runtime-compose-2.10.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/savedstate/savedstate-android/1.4.0/savedstate-android-1.4.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.9.0/kotlinx-coroutines-core-jvm-1.9.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/annotation/annotation-jvm/1.9.1/annotation-jvm-1.9.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/core/core-viewtree/1.0.0/core-viewtree-1.0.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-viewmodel-savedstate-android/2.10.0/lifecycle-viewmodel-savedstate-android-2.10.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/navigationevent/navigationevent-android/1.0.0/navigationevent-android-1.0.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/profileinstaller/profileinstaller/1.4.1/profileinstaller-1.4.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/tracing/tracing/1.2.0/tracing-1.2.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/annotation/annotation-experimental/1.4.1/annotation-experimental-1.4.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/runtime/runtime-annotation-android/1.10.4/runtime-annotation-android-1.10.4-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlinx/kotlinx-coroutines-android/1.9.0/kotlinx-coroutines-android-1.9.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/collection/collection-jvm/1.5.0/collection-jvm-1.5.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/savedstate/savedstate-compose-android/1.3.2/savedstate-compose-android-1.3.2-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/runtime/runtime-retain-android/1.10.4/runtime-retain-android-1.10.4-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-geometry-android/1.10.4/ui-geometry-android-1.10.4-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-graphics-android/1.10.4/ui-graphics-android-1.10.4-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-text-android/1.10.4/ui-text-android-1.10.4-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-unit-android/1.10.4/ui-unit-android-1.10.4-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-util-android/1.10.4/ui-util-android-1.10.4-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jspecify/jspecify/1.0.0/jspecify-1.0.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/activity/activity-ktx/1.7.0/activity-ktx-1.7.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/autofill/autofill/1.0.0/autofill-1.0.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/core/core/1.18.0/core-1.18.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/customview/customview-poolingcontainer/1.0.0/customview-poolingcontainer-1.0.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/emoji2/emoji2/1.4.0/emoji2-1.4.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-viewmodel-ktx/2.9.2/lifecycle-viewmodel-ktx-2.9.2-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/savedstate/savedstate-ktx/1.3.1/savedstate-ktx-1.3.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/transition/transition/1.6.0/transition-1.6.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/window/window/1.5.0/window-1.5.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/annotations/23.0.0/annotations-23.0.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/arch/core/core-common/2.2.0/core-common-2.2.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/arch/core/core-runtime/2.2.0/core-runtime-2.2.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-runtime-ktx-android/2.10.0/lifecycle-runtime-ktx-android-2.10.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.7.3/kotlinx-serialization-core-jvm-1.7.3-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-livedata-core/2.10.0/lifecycle-livedata-core-2.10.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/startup/startup-runtime/1.1.1/startup-runtime-1.1.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/concurrent/concurrent-futures/1.1.0/concurrent-futures-1.1.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/graphics/graphics-path/1.0.1/graphics-path-1.0.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/collection/collection-ktx/1.4.2/collection-ktx-1.4.2-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/versionedparcelable/versionedparcelable/1.1.1/versionedparcelable-1.1.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/interpolator/interpolator/1.0.0/interpolator-1.0.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-process/2.4.1/lifecycle-process-2.4.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/dynamicanimation/dynamicanimation/1.0.0/dynamicanimation-1.0.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/window/window-core-android/1.5.0/window-core-android-1.5.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/legacy/legacy-support-core-utils/1.0.0/legacy-support-core-utils-1.0.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/documentfile/documentfile/1.0.0/documentfile-1.0.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/loader/loader/1.0.0/loader-1.0.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/localbroadcastmanager/localbroadcastmanager/1.0.0/localbroadcastmanager-1.0.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/print/print/1.0.0/print-1.0.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-livedata/2.10.0/lifecycle-livedata-2.10.0-sources.jar"
+      ]
+    },
+    {
+      "name": "androidx.benchmark:benchmark-macro-junit4:1.4.1@module:baselineprofile",
+      "kind": "AAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/benchmark/benchmark-macro-junit4/1.4.1/benchmark-macro-junit4-1.4.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/benchmark/benchmark-macro/1.4.1/benchmark-macro-1.4.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/benchmark/benchmark-common/1.4.1/benchmark-common-1.4.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/rules/1.5.0/rules-1.5.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/core/core/1.9.0/core-1.9.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/profileinstaller/profileinstaller/1.4.1/profileinstaller-1.4.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/tracing/tracing-ktx/1.1.0/tracing-ktx-1.1.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/tracing/tracing-perfetto/1.0.0/tracing-perfetto-1.0.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/tracing/tracing-perfetto-binary/1.0.0/tracing-perfetto-binary-1.0.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/tracing/tracing-perfetto-handshake/1.0.0/tracing-perfetto-handshake-1.0.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/squareup/wire/wire-runtime-jvm/5.2.1/wire-runtime-jvm-5.2.1.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/annotation/annotation-experimental/1.4.1/annotation-experimental-1.4.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/benchmark/benchmark-traceprocessor-jvm/1.4.1/benchmark-traceprocessor-jvm-1.4.1.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/squareup/moshi/moshi/1.13.0/moshi-1.13.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlinx/kotlinx-coroutines-android/1.8.1/kotlinx-coroutines-android-1.8.1.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/annotation/1.0.1/annotation-1.0.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-runtime/2.3.1/lifecycle-runtime-2.3.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/versionedparcelable/versionedparcelable/1.1.1/versionedparcelable-1.1.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/collection/collection/1.0.0/collection-1.0.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/startup/startup-runtime/1.1.1/startup-runtime-1.1.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/squareup/okio/okio-jvm/3.9.1/okio-jvm-3.9.1.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/arch/core/core-common/2.1.0/core-common-2.1.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/arch/core/core-runtime/2.1.0/core-runtime-2.1.0-exploded/classes.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/benchmark/benchmark-macro-junit4/1.4.1/benchmark-macro-junit4-1.4.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/benchmark/benchmark-macro/1.4.1/benchmark-macro-1.4.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/benchmark/benchmark-common/1.4.1/benchmark-common-1.4.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/rules/1.5.0/rules-1.5.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jspecify/jspecify/1.0.0/jspecify-1.0.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/core/core/1.9.0/core-1.9.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/profileinstaller/profileinstaller/1.4.1/profileinstaller-1.4.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/tracing/tracing-ktx/1.1.0/tracing-ktx-1.1.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/tracing/tracing-perfetto/1.0.0/tracing-perfetto-1.0.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/tracing/tracing-perfetto-binary/1.0.0/tracing-perfetto-binary-1.0.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/tracing/tracing-perfetto-handshake/1.0.0/tracing-perfetto-handshake-1.0.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/squareup/wire/wire-runtime-jvm/5.2.1/wire-runtime-jvm-5.2.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/annotation/annotation-experimental/1.4.1/annotation-experimental-1.4.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/benchmark/benchmark-traceprocessor-jvm/1.4.1/benchmark-traceprocessor-jvm-1.4.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/squareup/moshi/moshi/1.13.0/moshi-1.13.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlinx/kotlinx-coroutines-android/1.8.1/kotlinx-coroutines-android-1.8.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/annotation/1.0.1/annotation-1.0.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-runtime/2.3.1/lifecycle-runtime-2.3.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/versionedparcelable/versionedparcelable/1.1.1/versionedparcelable-1.1.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/collection/collection/1.0.0/collection-1.0.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/startup/startup-runtime/1.1.1/startup-runtime-1.1.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/squareup/okio/okio-jvm/3.9.1/okio-jvm-3.9.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/arch/core/core-common/2.1.0/core-common-2.1.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/arch/core/core-runtime/2.1.0/core-runtime-2.1.0-sources.jar"
+      ]
+    },
+    {
+      "name": "androidx.compose.animation:animation@module:app",
+      "kind": "AAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/animation/animation-android/1.10.4/animation-android-1.10.4-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/animation/animation-core-android/1.10.4/animation-core-android-1.10.4-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/foundation/foundation-layout-android/1.10.4/foundation-layout-android-1.10.4-exploded/classes.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/animation/animation-android/1.10.4/animation-android-1.10.4-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/animation/animation-core-android/1.10.4/animation-core-android-1.10.4-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/foundation/foundation-layout-android/1.10.4/foundation-layout-android-1.10.4-sources.jar"
+      ]
+    },
+    {
+      "name": "androidx.compose.foundation:foundation@module:app",
+      "kind": "AAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/foundation/foundation-android/1.10.4/foundation-android-1.10.4-exploded/classes.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/foundation/foundation-android/1.10.4/foundation-android-1.10.4-sources.jar"
+      ]
+    },
+    {
+      "name": "androidx.compose.material3:material3@module:app",
+      "kind": "AAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/material3/material3-android/1.4.0/material3-android-1.4.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/material/material-ripple-android/1.8.1/material-ripple-android-1.8.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-common-java8/2.10.0/lifecycle-common-java8-2.10.0.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/material3/material3-android/1.4.0/material3-android-1.4.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/material/material-ripple/1.8.1/material-ripple-1.8.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-common-java8/2.6.1/lifecycle-common-java8-2.6.1-sources.jar"
+      ]
+    },
+    {
+      "name": "androidx.compose.material:material-icons-extended@module:app",
+      "kind": "AAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/material/material-icons-extended-android/1.7.8/material-icons-extended-android-1.7.8-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/material/material-icons-core-android/1.7.8/material-icons-core-android-1.7.8-exploded/classes.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/material/material-icons-extended/1.7.8/material-icons-extended-1.7.8-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/material/material-icons-core/1.7.8/material-icons-core-1.7.8-sources.jar"
+      ]
+    },
+    {
+      "name": "androidx.compose.ui:ui-test-junit4@module:app",
+      "kind": "AAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-test-junit4-android/1.10.4/ui-test-junit4-android-1.10.4-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-test-android/1.10.4/ui-test-android-1.10.4-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/ext/junit/1.2.1/junit-1.2.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/core/1.6.1/core-1.6.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/monitor/1.7.1/monitor-1.7.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/espresso/espresso-core/3.6.1/espresso-core-3.6.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/espresso/espresso-idling-resource/3.6.1/espresso-idling-resource-3.6.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/services/storage/1.5.0/storage-1.5.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/concurrent/concurrent-futures-ktx/1.1.0/concurrent-futures-ktx-1.1.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.7.1/kotlinx-coroutines-core-jvm-1.7.1.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/runner/1.6.1/runner-1.6.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/hamcrest/hamcrest-library/1.3/hamcrest-library-1.3.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-test-junit4-android/1.10.4/ui-test-junit4-android-1.10.4-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-test-android/1.10.4/ui-test-android-1.10.4-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/ext/junit/1.2.1/junit-1.2.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/core/1.6.1/core-1.6.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/monitor/1.7.1/monitor-1.7.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/espresso/espresso-core/3.6.1/espresso-core-3.6.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/espresso/espresso-idling-resource/3.6.1/espresso-idling-resource-3.6.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/services/storage/1.5.0/storage-1.5.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/concurrent/concurrent-futures-ktx/1.1.0/concurrent-futures-ktx-1.1.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.7.1/kotlinx-coroutines-core-jvm-1.7.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/runner/1.6.1/runner-1.6.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/hamcrest/hamcrest-library/1.3/hamcrest-library-1.3-sources.jar"
+      ]
+    },
+    {
+      "name": "androidx.compose.ui:ui-test-manifest@module:app",
+      "kind": "AAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-test-manifest/1.10.4/ui-test-manifest-1.10.4-exploded/classes.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-test-manifest/1.10.4/ui-test-manifest-1.10.4-sources.jar"
+      ]
+    },
+    {
+      "name": "androidx.compose.ui:ui-tooling-preview@module:app",
+      "kind": "AAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-tooling-preview-android/1.10.4/ui-tooling-preview-android-1.10.4-exploded/classes.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-tooling-preview-android/1.10.4/ui-tooling-preview-android-1.10.4-sources.jar"
+      ]
+    },
+    {
+      "name": "androidx.compose.ui:ui-tooling@module:app",
+      "kind": "AAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-tooling-android/1.10.4/ui-tooling-android-1.10.4-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-tooling-data-android/1.10.4/ui-tooling-data-android-1.10.4-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/material/material/1.0.0/material-1.0.0-exploded/classes.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-tooling-android/1.10.4/ui-tooling-android-1.10.4-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/ui/ui-tooling-data-android/1.10.4/ui-tooling-data-android-1.10.4-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/compose/material/material/1.0.0/material-1.0.0-sources.jar"
+      ]
+    },
+    {
+      "name": "androidx.compose.ui:ui@module:app",
+      "kind": "AAR",
+      "classes": [],
+      "sources": []
+    },
+    {
+      "name": "androidx.core:core-ktx:1.18.0@module:app",
+      "kind": "AAR",
+      "classes": [],
+      "sources": []
+    },
+    {
+      "name": "androidx.datastore:datastore-preferences:1.2.1@module:app",
+      "kind": "AAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/datastore/datastore-preferences-android/1.2.1/datastore-preferences-android-1.2.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/datastore/datastore-android/1.2.1/datastore-android-1.2.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/datastore/datastore-preferences-core-android/1.2.1/datastore-preferences-core-android-1.2.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/datastore/datastore-core-android/1.2.1/datastore-core-android-1.2.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/datastore/datastore-core-okio-jvm/1.2.1/datastore-core-okio-jvm-1.2.1.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/squareup/okio/okio-jvm/3.9.1/okio-jvm-3.9.1.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/datastore/datastore-preferences-proto/1.2.1/datastore-preferences-proto-1.2.1.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlinx/kotlinx-serialization-json-jvm/1.7.3/kotlinx-serialization-json-jvm-1.7.3.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/datastore/datastore-preferences-external-protobuf/1.2.1/datastore-preferences-external-protobuf-1.2.1.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/datastore/datastore-preferences-android/1.2.1/datastore-preferences-android-1.2.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/datastore/datastore-android/1.2.1/datastore-android-1.2.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/datastore/datastore-preferences-core-android/1.2.1/datastore-preferences-core-android-1.2.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/datastore/datastore-core-android/1.2.1/datastore-core-android-1.2.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/datastore/datastore-core-okio-jvm/1.2.1/datastore-core-okio-jvm-1.2.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/squareup/okio/okio-jvm/3.9.1/okio-jvm-3.9.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/datastore/datastore-preferences-proto/1.2.1/datastore-preferences-proto-1.2.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlinx/kotlinx-serialization-json-jvm/1.7.3/kotlinx-serialization-json-jvm-1.7.3-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/datastore/datastore-preferences-external-protobuf/1.2.1/datastore-preferences-external-protobuf-1.2.1-sources.jar"
+      ]
+    },
+    {
+      "name": "androidx.lifecycle:lifecycle-runtime-ktx:2.10.0@module:app",
+      "kind": "AAR",
+      "classes": [],
+      "sources": []
+    },
+    {
+      "name": "androidx.lifecycle:lifecycle-service:2.10.0@module:app",
+      "kind": "AAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-service/2.10.0/lifecycle-service-2.10.0-exploded/classes.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-service/2.10.0/lifecycle-service-2.10.0-sources.jar"
+      ]
+    },
+    {
+      "name": "androidx.lifecycle:lifecycle-viewmodel-compose:2.10.0@module:app",
+      "kind": "AAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-viewmodel-compose-android/2.10.0/lifecycle-viewmodel-compose-android-2.10.0-exploded/classes.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-viewmodel-compose-android/2.10.0/lifecycle-viewmodel-compose-android-2.10.0-sources.jar"
+      ]
+    },
+    {
+      "name": "androidx.profileinstaller:profileinstaller:1.4.1@module:app",
+      "kind": "AAR",
+      "classes": [],
+      "sources": []
+    },
+    {
+      "name": "androidx.test.espresso:espresso-core:3.6.1@module:app",
+      "kind": "AAR",
+      "classes": [],
+      "sources": []
+    },
+    {
+      "name": "androidx.test.espresso:espresso-core:3.6.1@module:baselineprofile",
+      "kind": "AAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/espresso/espresso-core/3.6.1/espresso-core-3.6.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/espresso/espresso-idling-resource/3.6.1/espresso-idling-resource-3.6.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/runner/1.6.1/runner-1.6.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/errorprone/error_prone_annotations/2.18.0/error_prone_annotations-2.18.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/javax/inject/javax.inject/1/javax.inject-1.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/hamcrest/hamcrest-library/1.3/hamcrest-library-1.3.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/espresso/espresso-core/3.6.1/espresso-core-3.6.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/espresso/espresso-idling-resource/3.6.1/espresso-idling-resource-3.6.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/runner/1.6.1/runner-1.6.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/errorprone/error_prone_annotations/2.18.0/error_prone_annotations-2.18.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/javax/inject/javax.inject/1/javax.inject-1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/hamcrest/hamcrest-library/1.3/hamcrest-library-1.3-sources.jar"
+      ]
+    },
+    {
+      "name": "androidx.test.ext:junit:1.2.1@module:app",
+      "kind": "AAR",
+      "classes": [],
+      "sources": []
+    },
+    {
+      "name": "androidx.test.ext:junit:1.2.1@module:baselineprofile",
+      "kind": "AAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/ext/junit/1.2.1/junit-1.2.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/annotation/annotation-jvm/1.8.1/annotation-jvm-1.8.1.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/services/storage/1.5.0/storage-1.5.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/core/1.6.1/core-1.6.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/monitor/1.7.1/monitor-1.7.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/junit/junit/4.13.2/junit-4.13.2.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlin/kotlin-stdlib/2.0.21/kotlin-stdlib-2.0.21.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/concurrent/concurrent-futures-ktx/1.1.0/concurrent-futures-ktx-1.1.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-common/2.3.1/lifecycle-common-2.3.1.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/tracing/tracing/1.1.0/tracing-1.1.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/guava/listenablefuture/1.0/listenablefuture-1.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.7.1/kotlinx-coroutines-core-jvm-1.7.1.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/annotations/23.0.0/annotations-23.0.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/concurrent/concurrent-futures/1.1.0/concurrent-futures-1.1.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.8.1/kotlinx-coroutines-core-jvm-1.8.1.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.8.20/kotlin-stdlib-jdk8-1.8.20.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.8.20/kotlin-stdlib-jdk7-1.8.20.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/ext/junit/1.2.1/junit-1.2.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/annotation/annotation-jvm/1.8.1/annotation-jvm-1.8.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/services/storage/1.5.0/storage-1.5.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/core/1.6.1/core-1.6.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/monitor/1.7.1/monitor-1.7.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/junit/junit/4.13.2/junit-4.13.2-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlin/kotlin-stdlib/2.0.21/kotlin-stdlib-2.0.21-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/concurrent/concurrent-futures-ktx/1.1.0/concurrent-futures-ktx-1.1.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/lifecycle/lifecycle-common/2.3.1/lifecycle-common-2.3.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/tracing/tracing/1.1.0/tracing-1.1.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/guava/listenablefuture/1.0/listenablefuture-1.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.7.1/kotlinx-coroutines-core-jvm-1.7.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/annotations/23.0.0/annotations-23.0.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/concurrent/concurrent-futures/1.1.0/concurrent-futures-1.1.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.8.1/kotlinx-coroutines-core-jvm-1.8.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.8.20/kotlin-stdlib-jdk8-1.8.20-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.8.20/kotlin-stdlib-jdk7-1.8.20-sources.jar"
+      ]
+    },
+    {
+      "name": "androidx.test.uiautomator:uiautomator:2.3.0@module:baselineprofile",
+      "kind": "AAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/uiautomator/uiautomator/2.3.0/uiautomator-2.3.0-exploded/classes.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/test/uiautomator/uiautomator/2.3.0/uiautomator-2.3.0-sources.jar"
+      ]
+    },
+    {
+      "name": "app.cash.turbine:turbine:1.1.0@module:app",
+      "kind": "JAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/app/cash/turbine/turbine-jvm/1.1.0/turbine-jvm-1.1.0.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/app/cash/turbine/turbine-jvm/1.1.0/turbine-jvm-1.1.0-sources.jar"
+      ]
+    },
+    {
+      "name": "com.google.dagger:hilt-android:2.60.1@module:app",
+      "kind": "AAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/dagger/hilt-android/2.60.1/hilt-android-2.60.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/dagger/dagger/2.60.1/dagger-2.60.1.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/dagger/dagger-lint-aar/2.60.1/dagger-lint-aar-2.60.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/dagger/hilt-core/2.60.1/hilt-core-2.60.1.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/fragment/fragment/1.5.1/fragment-1.5.1-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/javax/inject/javax.inject/1/javax.inject-1.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/viewpager/viewpager/1.0.0/viewpager-1.0.0-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/customview/customview/1.0.0/customview-1.0.0-exploded/classes.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/dagger/hilt-android/2.60.1/hilt-android-2.60.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/dagger/dagger/2.60.1/dagger-2.60.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/dagger/hilt-core/2.60.1/hilt-core-2.60.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/fragment/fragment/1.5.1/fragment-1.5.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/javax/inject/javax.inject/1/javax.inject-1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/viewpager/viewpager/1.0.0/viewpager-1.0.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/androidx/customview/customview/1.0.0/customview-1.0.0-sources.jar"
+      ]
+    },
+    {
+      "name": "com.google.dagger:hilt-compiler:2.60.1@module:app",
+      "kind": "JAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/dagger/hilt-compiler/2.60.1/hilt-compiler-2.60.1.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/dagger/dagger-compiler/2.60.1/dagger-compiler-2.60.1.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/dagger/dagger-spi/2.60.1/dagger-spi-2.60.1.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/devtools/ksp/symbol-processing-api/2.3.7/symbol-processing-api-2.3.7.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/guava/guava/33.6.0-android/guava-33.6.0-android.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/squareup/javapoet/1.13.0/javapoet-1.13.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/net/ltgt/gradle/incap/incap/0.2/incap-0.2.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlin/kotlin-metadata-jvm/2.3.21/kotlin-metadata-jvm-2.3.21.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/googlejavaformat/google-java-format/1.33.0/google-java-format-1.33.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/squareup/kotlinpoet/1.11.0/kotlinpoet-1.11.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/checkerframework/checker-compat-qual/2.5.3/checker-compat-qual-2.5.3.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/errorprone/error_prone_annotations/2.47.0/error_prone_annotations-2.47.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.9.10/kotlin-stdlib-jdk8-1.9.10.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlin/kotlin-reflect/1.9.10/kotlin-reflect-1.9.10.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.9.10/kotlin-stdlib-jdk7-1.9.10.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/dagger/hilt-compiler/2.60.1/hilt-compiler-2.60.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/dagger/dagger-compiler/2.60.1/dagger-compiler-2.60.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/dagger/dagger-spi/2.60.1/dagger-spi-2.60.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/devtools/ksp/symbol-processing-api/2.3.7/symbol-processing-api-2.3.7-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/guava/guava/33.6.0-jre/guava-33.6.0-jre-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/squareup/javapoet/1.13.0/javapoet-1.13.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/net/ltgt/gradle/incap/incap/0.2/incap-0.2-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlin/kotlin-metadata-jvm/2.3.21/kotlin-metadata-jvm-2.3.21-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/googlejavaformat/google-java-format/1.33.0/google-java-format-1.33.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/squareup/kotlinpoet/1.11.0/kotlinpoet-1.11.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/checkerframework/checker-compat-qual/2.5.3/checker-compat-qual-2.5.3-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/errorprone/error_prone_annotations/2.47.0/error_prone_annotations-2.47.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.9.10/kotlin-stdlib-jdk8-1.9.10-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlin/kotlin-reflect/1.9.10/kotlin-reflect-1.9.10-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.9.10/kotlin-stdlib-jdk7-1.9.10-sources.jar"
+      ]
+    },
+    {
+      "name": "dev.rikka.shizuku:api:13.1.5@module:app",
+      "kind": "AAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/dev/rikka/shizuku/api/13.1.5/api-13.1.5-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/dev/rikka/shizuku/aidl/13.1.5/aidl-13.1.5-exploded/classes.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/dev/rikka/shizuku/shared/13.1.5/shared-13.1.5-exploded/classes.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/dev/rikka/shizuku/api/13.1.5/api-13.1.5-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/dev/rikka/shizuku/aidl/13.1.5/aidl-13.1.5-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/dev/rikka/shizuku/shared/13.1.5/shared-13.1.5-sources.jar"
+      ]
+    },
+    {
+      "name": "dev.rikka.shizuku:provider:13.1.5@module:app",
+      "kind": "AAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/dev/rikka/shizuku/provider/13.1.5/provider-13.1.5-exploded/classes.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/dev/rikka/shizuku/provider/13.1.5/provider-13.1.5-sources.jar"
+      ]
+    },
+    {
+      "name": "io.mockk:mockk:1.13.10@module:app",
+      "kind": "JAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/io/mockk/mockk-jvm/1.13.10/mockk-jvm-1.13.10.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/io/mockk/mockk-dsl-jvm/1.13.10/mockk-dsl-jvm-1.13.10.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/io/mockk/mockk-agent-jvm/1.13.10/mockk-agent-jvm-1.13.10.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/io/mockk/mockk-agent-api-jvm/1.13.10/mockk-agent-api-jvm-1.13.10.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/io/mockk/mockk-core-jvm/1.13.10/mockk-core-jvm-1.13.10.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/junit/jupiter/junit-jupiter/5.8.2/junit-jupiter-5.8.2.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/objenesis/objenesis/3.3/objenesis-3.3.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/net/bytebuddy/byte-buddy/1.14.6/byte-buddy-1.14.6.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/net/bytebuddy/byte-buddy-agent/1.14.6/byte-buddy-agent-1.14.6.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/junit/jupiter/junit-jupiter-api/5.8.2/junit-jupiter-api-5.8.2.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/junit/jupiter/junit-jupiter-params/5.8.2/junit-jupiter-params-5.8.2.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/junit/jupiter/junit-jupiter-engine/5.8.2/junit-jupiter-engine-5.8.2.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/junit/platform/junit-platform-commons/1.8.2/junit-platform-commons-1.8.2.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/junit/platform/junit-platform-engine/1.8.2/junit-platform-engine-1.8.2.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/io/mockk/mockk-jvm/1.13.10/mockk-jvm-1.13.10-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/io/mockk/mockk-dsl-jvm/1.13.10/mockk-dsl-jvm-1.13.10-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/io/mockk/mockk-agent-jvm/1.13.10/mockk-agent-jvm-1.13.10-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/io/mockk/mockk-agent-api-jvm/1.13.10/mockk-agent-api-jvm-1.13.10-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/io/mockk/mockk-core-jvm/1.13.10/mockk-core-jvm-1.13.10-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/junit/jupiter/junit-jupiter/5.8.2/junit-jupiter-5.8.2-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/objenesis/objenesis/3.3/objenesis-3.3-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/net/bytebuddy/byte-buddy/1.14.6/byte-buddy-1.14.6-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/net/bytebuddy/byte-buddy-agent/1.14.6/byte-buddy-agent-1.14.6-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/junit/jupiter/junit-jupiter-api/5.8.2/junit-jupiter-api-5.8.2-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/junit/jupiter/junit-jupiter-params/5.8.2/junit-jupiter-params-5.8.2-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/junit/jupiter/junit-jupiter-engine/5.8.2/junit-jupiter-engine-5.8.2-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/junit/platform/junit-platform-commons/1.8.2/junit-platform-commons-1.8.2-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/junit/platform/junit-platform-engine/1.8.2/junit-platform-engine-1.8.2-sources.jar"
+      ]
+    },
+    {
+      "name": "junit:junit:4.13.2@module:app",
+      "kind": "JAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/junit/junit/4.13.2/junit-4.13.2.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/junit/junit/4.13.2/junit-4.13.2-sources.jar",
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3-sources.jar"
+      ]
+    },
+    {
+      "name": "kotlin-stdlib",
+      "kind": "JAR",
+      "classes": [
+        ".platform/kotlin-stdlib-2.4.0.jar"
+      ],
+      "sources": []
+    },
+    {
+      "name": "org.jetbrains.kotlinx:kotlinx-coroutines-test:1.8.0@module:app",
+      "kind": "JAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlinx/kotlinx-coroutines-test-jvm/1.9.0/kotlinx-coroutines-test-jvm-1.9.0.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/jetbrains/kotlinx/kotlinx-coroutines-test-jvm/1.9.0/kotlinx-coroutines-test-jvm-1.9.0-sources.jar"
+      ]
+    },
+    {
+      "name": "org.json:json:20240303@module:app",
+      "kind": "JAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/json/json/20240303/json-20240303.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/json/json/20240303/json-20240303-sources.jar"
+      ]
+    },
+    {
+      "name": "org.lsposed.hiddenapibypass:hiddenapibypass:6.1@module:app",
+      "kind": "AAR",
+      "classes": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/lsposed/hiddenapibypass/hiddenapibypass/6.1/hiddenapibypass-6.1-exploded/classes.jar"
+      ],
+      "sources": [
+        "/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/.platform/caches/resolved-deps/org/lsposed/hiddenapibypass/hiddenapibypass/6.1/hiddenapibypass-6.1-sources.jar"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "id": "Smart Island",
+      "name": "Smart Island",
+      "root": "",
+      "buildSystem": "gradle-compat",
+      "settings": {},
+      "modules": [
+        {
+          "id": "app",
+          "name": "app",
+          "dir": "app"
+        },
+        {
+          "id": "baselineprofile",
+          "name": "baselineprofile",
+          "dir": "baselineprofile"
+        }
+      ],
+      "libraries": []
+    }
+  ]
+}
